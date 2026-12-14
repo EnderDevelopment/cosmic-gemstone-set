@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "prism:amethyst_heart",
+      "menu_category": {"category": "items"}
+    },
+    "components": {
+      "minecraft:icon": {"textures": {"default": "prism_amethyst_heart"}},
+      "minecraft:display_name": {"value": "item.prism:amethyst_heart.name"},
+      "minecraft:max_stack_size": 64,
+      "minecraft:glint": true,
+      "minecraft:foil": true,
+      "minecraft:hand_equipped": false,
+      "minecraft:render_offsets": "tools",
+      "minecraft:attachable": {
+        "id": "prism:amethyst_heart",
+        "texture": "prism_amethyst_heart"
+      }
+    }
+  }
+}

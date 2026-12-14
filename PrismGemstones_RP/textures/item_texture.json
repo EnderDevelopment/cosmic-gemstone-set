@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "PrismGemstones",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "prism_ruby": {"textures": "textures/items/prism_ruby"},
+    "prism_sapphire": {"textures": "textures/items/prism_sapphire"},
+    "prism_emerald_glow": {"textures": "textures/items/prism_emerald_glow"},
+    "prism_topaz": {"textures": "textures/items/prism_topaz"},
+    "prism_amethyst_heart": {"textures": "textures/items/prism_amethyst_heart"},
+    "prism_diamond_pure": {"textures": "textures/items/prism_diamond_pure"}
+  }
+}
